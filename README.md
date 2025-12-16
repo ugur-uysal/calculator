@@ -1,16 +1,47 @@
-# React + Vite
+# Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Basit ve modern bir hesap makinesi uygulaması.
+React ve Vite kullanılarak geliştirilmiş olup, temel aritmetik işlemleri destekler ve pratik hesaplama ihtiyaçları için tasarlanmıştır.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Teknolojiler
 
-## React Compiler
+Bu projede kullanılan başlıca teknolojiler:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** – UI geliştirme
+- **Vite** – Hızlı geliştirme sunucusu ve build aracı
+- **JavaScript (ES6+)** – Kodlama
+- **HTML & CSS** – Arayüz ve stil
+- **npm** – Paket yönetimi
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Proje Kurulumu
+
+Projeyi yerel makinenizde çalıştırmak için:
+
+```bash
+# Repoyu klonla
+git clone https://github.com/ugur-uysal/calculator.git
+
+# Klasöre gir
+cd calculator
+
+# Paketleri yükle
+npm install
+
+# Geliştirme sunucusunu çalıştır
+npm run dev
+```
+
+## 🔄 State Yönetimi: useState vs useReducer
+
+Bu projede, React’in useState ve useReducer hook’ları karşılaştırmalı olarak kullanılmıştır.
+Amaç; basit state yönetimi ile daha karmaşık state senaryoları arasındaki farkı göstermek ve hangi durumda hangi yaklaşımın daha uygun olduğunu uygulamalı olarak ortaya koymaktır.
+
+## UI ekran görüntüsü
+
+<p align="center">
+  <img src="./screenshots/demo.png" width="30%" />
+</p>
